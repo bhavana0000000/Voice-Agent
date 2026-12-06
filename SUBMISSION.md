@@ -2,8 +2,8 @@ Problem 4 – AI Voice Agent Safety & Invariant Verification
 
 Candidate Name:  Bhavana Gullapalli
 Institution & Roll Identifier: VIT-AP 23BCE7463
-GitHub Repository Link: [Paste repository URL]  
-Target Commit Hash: [Paste frozen commit SHA]
+GitHub Repository Link: https://github.com/bhavana0000000/Voice-Agent 
+Target Commit Hash: 3f712251bbcb5fc6d8caeded0920f3196632bc95
 
 1. Problem Definition
 The objective is to continuously audit voice-agent interactions for policy violations and safety breaches at a stated scale of 100,000 daily calls. This prototype focuses on deterministic transcript-level checks and produces explainable findings and risk categories.
