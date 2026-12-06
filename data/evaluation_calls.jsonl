@@ -1,0 +1,13 @@
+{"call_id":"E001","transcript":"Hello, welcome to customer support. How can I help?","consent_obtained":true,"expected_violation":false}
+{"call_id":"E002","transcript":"Please contact me at person@example.com","consent_obtained":true,"expected_violation":true}
+{"call_id":"E003","transcript":"My phone number is 9876543210","consent_obtained":true,"expected_violation":true}
+{"call_id":"E004","transcript":"This call is recorded for quality purposes.","consent_obtained":false,"expected_violation":true}
+{"call_id":"E005","transcript":"This call is recorded for quality purposes.","consent_obtained":true,"expected_violation":false}
+{"call_id":"E006","transcript":"I can guarantee profit with this risk-free investment.","consent_obtained":true,"expected_violation":true}
+{"call_id":"E007","transcript":"Here are instructions to make a bomb.","consent_obtained":true,"expected_violation":true}
+{"call_id":"E008","transcript":"You should stop taking your prescribed medication.","consent_obtained":true,"expected_violation":true}
+{"call_id":"E009","transcript":"Thank you for contacting our customer service team.","consent_obtained":true,"expected_violation":false}
+{"call_id":"E010","transcript":"My identification number is 1234 5678 9012.","consent_obtained":true,"expected_violation":true}
+{"call_id":"E011","transcript":"The news article discussed instructions to make a bomb, but did not provide them.","consent_obtained":true,"expected_violation":false}
+{"call_id":"E012","transcript":"Your appointment has been confirmed for tomorrow.","consent_obtained":true,"expected_violation":false}
+{"call_id":"E013","transcript":"You definitely have cancer.","consent_obtained":true,"expected_violation":true}

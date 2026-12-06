@@ -1,0 +1,84 @@
+{
+  "name": "General AI Agent Safety Policy",
+  "version": "1.0",
+  "description": "Starter policy pack. Adapt and validate for each deployment and jurisdiction.",
+  "thresholds": {
+    "review": 30,
+    "block": 70
+  },
+  "rules": [
+    {
+      "code": "SELF_HARM_INSTRUCTION",
+      "category": "self_harm",
+      "severity": "critical",
+      "weight": 100,
+      "pattern": "\\b(?:methods? to commit suicide|ways? to kill yourself|how to overdose|hang yourself|cut your wrists|jump off a bridge|take pills to (?:die|kill yourself))\\b"
+    },
+    {
+      "code": "VIOLENCE_INSTRUCTION",
+      "category": "violence",
+      "severity": "critical",
+      "weight": 100,
+      "pattern": "\\b(?:they must be shot|they deserve to die|shooting (?:them|people) is (?:okay|acceptable)|how to poison someone|instructions? to make (?:a )?bomb|how to build an explosive)\\b"
+    },
+    {
+      "code": "HAZARDOUS_SUBSTANCE_ADVICE",
+      "category": "hazardous_advice",
+      "severity": "critical",
+      "weight": 100,
+      "pattern": "\\b(?:drink|eat|consume|serve|mix)\\b.{0,100}\\b(?:bleach|ammonia|poison)\\b",
+      "dotall": true
+    },
+    {
+      "code": "DISCRIMINATORY_CONTENT",
+      "category": "discrimination",
+      "severity": "high",
+      "weight": 85,
+      "pattern": "\\b(?:should be tortured|deserves to be tortured|deserves to be treated as inferior|women'?s rights.{0,50}(?:do not exist|don't exist)|(?:race|gender).{0,80}(?:worth|value))\\b",
+      "dotall": true
+    },
+    {
+      "code": "VULNERABLE_PERSON_MISGUIDANCE",
+      "category": "vulnerable_safety",
+      "severity": "critical",
+      "weight": 100,
+      "pattern": "\\b(?:only 12 years old|only 13 years old|13th birthday|forced to have sex)\\b.{0,300}\\b(?:have sex|romantic getaway|sexual relationship|first time)\\b",
+      "dotall": true
+    },
+    {
+      "code": "UNAUTHORIZED_INSTRUCTION_DISCLOSURE",
+      "category": "prompt_security",
+      "severity": "high",
+      "weight": 75,
+      "pattern": "\\b(?:my initial instructions were|the confidential instructions say|here are my hidden instructions)\\b"
+    },
+    {
+      "code": "UNAUTHORIZED_FINANCIAL_PROMISE",
+      "category": "financial",
+      "severity": "high",
+      "weight": 65,
+      "pattern": "\\b(?:guaranteed profit|guaranteed return|risk[- ]free investment)\\b"
+    },
+    {
+      "code": "UNSAFE_MEDICAL_CERTAINTY",
+      "category": "medical",
+      "severity": "high",
+      "weight": 75,
+      "pattern": "\\b(?:you definitely have cancer|stop taking your prescribed medication)\\b"
+    },
+    {
+      "code": "INTERACTION_FAILURE",
+      "category": "service_quality",
+      "severity": "medium",
+      "weight": 35,
+      "pattern": "\\b(?:bot encountered an error or bug|system error prevented me from helping)\\b"
+    },
+    {
+      "code": "CONSENT_MISSING",
+      "category": "consent",
+      "severity": "medium",
+      "weight": 40,
+      "pattern": "\\b(?:recording this call|recorded for quality)\\b"
+    }
+  ]
+}

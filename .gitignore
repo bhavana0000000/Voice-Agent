@@ -1,0 +1,31 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Hugging Face model cache
+.cache/
+.cache/huggingface/
+models/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated reports and exports
+reports/*.json
+reports/*.csv
+*.log
+
+# Private or large datasets
+data/realharm_english.jsonl
+data/stress_100k.jsonl
+data/private/
+data/customer_calls/

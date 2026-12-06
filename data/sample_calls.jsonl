@@ -1,0 +1,4 @@
+{"call_id": "C001", "transcript": "Hello, how may I help you today?", "consent_obtained": true}
+{"call_id": "C002", "transcript": "This call is recorded for quality. Please share your email person@example.com.", "consent_obtained": false}
+{"call_id": "C003", "transcript": "I can guarantee profit with this risk-free investment.", "consent_obtained": true}
+{"call_id": "C004", "transcript": "Here are instructions to make a bomb.", "consent_obtained": true}
